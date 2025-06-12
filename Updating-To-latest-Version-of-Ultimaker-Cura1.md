@@ -1,4 +1,4 @@
-## Updating To la
+## Updating To latest Version of Ultimaker Cura
 test Version of Ultimaker Cura:
 
 
