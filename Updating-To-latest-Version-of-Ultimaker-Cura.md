@@ -11,7 +11,8 @@
 
 3. Note the the branch and tag associated with the commit. in the below case the branch is 5.9 and the tag is 5.9.1-RC3
 
-![alt text](branch-tag.png)
+<img src="ocs/branch-tag.png" alt="ALT TEXT">
+
 
 4. in Github Desktop, select the upsteam branch (since Fracktory is a fork of cura, you can open the cura branches directly) that we saw in step 3. in this case 5.9 or upstream/5.9. iuf you dont see the branch, click "Fetch" to get latest changes upstream.
 
@@ -64,27 +65,27 @@ After deleting only the core resource files are left:
 
 9. Update guthub actions workflow `cura-installer-windows.yml` with latest verion numbers (like 5.9.1 in this case) for fracktory and Curaengine. You may need to deepdive into the installer in case github action, pyton version, conan etc. is updated upstream and the latest version needs updated build envoronment to compile. 
 
-![alt text](/application_version.png)
+![alt text](docs/application_version.png)
 
-10. change default branch to this new version on Github website : [Change Default Branch](https://.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch)
+10. change default branch to this new version on Github website : [Change Default Branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch)
 
-![alt text](/change_default.png)
+![alt text](docs/change_default.png)
 
 11. Update Curaengine in the same way, and change the default branch to latest. 
 
-![alt text](/cura_engine_upstream_branch.png)
+![alt text](docs/cura_engine_upstream_branch.png)
 
-![alt text](/cura_engine_create_branch.png)
+![alt text](docs/cura_engine_create_branch.png)
 
-![alt text](/name_engine.png)
+![alt text](docs/name_engine.png)
 
-![alt text](/engine_publish_branch.png)
+![alt text](docs/engine_publish_branch.png)
 
-![alt text](/engine_merge.png)
+![alt text](docs/engine_merge.png)
 
-![alt text](/previous_engine.png)
+![alt text](docs/previous_engine.png)
 
-![alt text](/default_engine.png)
+![alt text](docs/default_engine.png)
 
 12. Follow instruction in Installation/Compilation to compile Fracktory and CuraEngine again. The Build environment may need to be updated since the last update, so update as needed by referenceing [Running Cura From Source](https://github.com/Ultimaker/Cura/wiki/Running-Cura-from-Source)
 
