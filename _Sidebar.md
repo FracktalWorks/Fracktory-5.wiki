@@ -1,0 +1,18 @@
+## 📘 Navigation
+- Running from Source 
+    - [Installation Requirements](Installing-Requirements)
+    - [Installation Steps](Installation-Steps)
+    - [Recommended Settings](Common)
+- Compilation Executable 
+    - [Installation/Compilation](Compilation)
+    - [Activate and run](Activate-and-run)
+
+- Updating Cura
+    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura1)
+
+- Settings and Configuration 
+    - [Adding New Printer Definitions](Adding-New-Printer-Definitions)
+    - [Adding New Materials](Adding-New-Materials)
+    - [Adding New Materials and Intents](Adding-New-Materials-and-Intents)
+    - [Managing Custom Settings](Managing-Custom-Settings)
+    - [Available Custom Settings](Available-Custom-Settings)
