@@ -2,7 +2,7 @@
 
 1. Go to the Ultimaker Cura repository: [UM Cura Repo](https://github.com/Ultimaker/Cura) and open the release you want to update the Fracktory Version to:
 
-<!-- cura_repo_version.png -->
+cura_repo_version.png
 
 2. Open the Commit associated with the release:
 
