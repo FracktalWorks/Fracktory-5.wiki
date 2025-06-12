@@ -6,7 +6,7 @@ Welcome to the Fracktory-5 wiki!
     - [Installation Steps](Installation-Steps)
     - [Recommended Settings](Common-settings.md)
 - Compilation Executable 
-    - [Installation/Compilation](Installation/Compilation)
+    - [Installation/Compilation](Compilation)
     - [Activate and run](Activate-and-run)
 
 
