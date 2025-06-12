@@ -94,20 +94,20 @@ After deleting only the core resource files are left:
 ![cura_engine_upstream_branch](https://github.com/user-attachments/assets/35459ae7-1fe1-4c79-b5c5-2de4a793f958)
 
 
-![cura_engine_create_branch](https://github.com/user-attachments/assets/b2a2b20d-b3e2-4663-8298-a2e6545862ad)
+
 
 ![name_engine](https://github.com/user-attachments/assets/d6624033-48b3-4d44-b87b-02c21ee842c4)
 
 ![engine_publish_branch](https://github.com/user-attachments/assets/9882e7ce-c1b0-4145-add9-7ffad682ae49)
 
-![alt text](docs/engine_merge.png)
+
 ![engine_merge](https://github.com/user-attachments/assets/85422df7-8c13-4354-8591-ba2f3203cbeb)
 
-![alt text](docs/previous_engine.png)
+
 ![previous_engine](https://github.com/user-attachments/assets/54c61858-4122-43e2-83b9-8592195ca993)
 
 
-![alt text](docs/default_engine.png)
+
 ![default_engine](https://github.com/user-attachments/assets/199feda5-e7fc-4e6c-a89e-537ea88ca4be)
 
 12. Follow instruction in Installation/Compilation to compile Fracktory and CuraEngine again. The Build environment may need to be updated since the last update, so update as needed by referenceing [Running Cura From Source](https://github.com/Ultimaker/Cura/wiki/Running-Cura-from-Source)

@@ -4,7 +4,7 @@ Welcome to the Fracktory-5 wiki!
 - Running from Source 
     - [Installation Requirements](Installing-Requirements)
     - [Installation Steps](Installation-Steps)
-    - [Recommended Settings](Common-settings.md)
+    - [Recommended Settings](Common.md)
 - Compilation Executable 
     - [Installation/Compilation](Compilation)
     - [Activate and run](Activate-and-run)
