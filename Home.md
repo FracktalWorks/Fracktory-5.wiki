@@ -1,6 +1,5 @@
-Welcome to the Fracktory-5 wiki!
 
-## 📘 Navigation
+## 📘 Fracktory-5 Documentation
 - **Running from Source** 
     - To run the software from its source, you'll need to install several programs and tools on your Windows machine, such as Visual Studio, Python, CMake, Ninja, and Conan. There are specific version requirements for these tools, but a list of commonly working versions is also provided to help avoid compatibility issues. Detailed steps are available to guide you through the installation process for each of these necessary components.
 - **Compilation Executable** 
