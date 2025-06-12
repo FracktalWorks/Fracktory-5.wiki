@@ -12,7 +12,7 @@ Welcome to the Fracktory-5 wiki!
 
 
 - Updating Cura
-    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura.md)
+    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura1.md)
 
 
 - Settings and Configuration 
