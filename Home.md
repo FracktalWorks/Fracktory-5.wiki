@@ -1,21 +1,21 @@
 Welcome to the Fracktory-5 wiki!
 
 ## 📘 Navigation
-- Installation
-    - [Installing Requirements](Installing-Requirements)
+- Running from Source 
+    - [Installation Requirements](Installing-Requirements)
     - [Installation Steps](Installation-Steps)
+    - [Recommended Settings](Common-settings.md)
+- Compilation Executable 
     - [Installation/Compilation](Installation/Compilation)
-- [Prerequisites for Local Runner](Prerequisites-for-Local-Runner)
-
-- [Activate and run](Activate-and-run)
-    - [Settings latest verion for update checks](Settings-latest-verion-for-update-checks)
+    - [Activate and run](Activate-and-run)
 
 
-- [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura)
 
-- [Common Settings](Common-settings.md)
+- Updating Cura
+    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura.md)
 
-- Guide to Managing Printer Profiles and Settings
+
+- Settings and Configuration 
     - [Adding New Printer Definitions](Adding-New-Printer-Definitions)
     - [Adding New Materials](Adding-New-Materials)
     - [Adding New Materials and Intents](Adding-New-Materials-and-Intents)

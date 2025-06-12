@@ -13,5 +13,5 @@ Following programs need to be installed for running from source on Windows:
 - Ninja 1.10 or higher
 - Conan >=2.7.0 <3.0.0
 
-#### IMPORTANT NOTE: Install there using Powershell. Use the native powershell, not x86 version
-#### Check https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/ to know how to add programs to PATH
+IMPORTANT NOTE: Install there using Powershell. Use the native powershell, not x86 version
+Check https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/ to know how to add programs to PATH
