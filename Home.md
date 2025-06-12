@@ -6,7 +6,7 @@ Welcome to the Fracktory-5 wiki!
 - **Compilation Executable** 
     - The "Installation/Compilation" section details how to compile the software, which may involve   removing older packages and installing specific components like a custom Cura Engine or Fracktory using commands for cloning repositories and Conan for package management.
 
-    The "Activate and Run" section explains how to prepare and launch the compiled application. This includes setting environment paths, activating the virtual environment, and running the main application script.
+    - The "Activate and Run" section explains how to prepare and launch the compiled application. This includes setting environment paths, activating the virtual environment, and running the main application script.
 
 
 - **Updating Cura**
