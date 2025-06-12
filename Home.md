@@ -13,7 +13,7 @@ Welcome to the Fracktory-5 wiki!
 
 - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura)
 
-- [Common Settings](common-settings.md)
+- [Common Settings](Common-settings.md)
 
 - Guide to Managing Printer Profiles and Settings
     - [Adding New Printer Definitions](Adding-New-Printer-Definitions)
