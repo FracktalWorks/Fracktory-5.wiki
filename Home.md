@@ -4,7 +4,7 @@ Welcome to the Fracktory-5 wiki!
 - Running from Source 
     - [Installation Requirements](Installing-Requirements)
     - [Installation Steps](Installation-Steps)
-    - [Recommended Settings](Common.md)
+    - [Recommended Settings](Common)
 - Compilation Executable 
     - [Installation/Compilation](Compilation)
     - [Activate and run](Activate-and-run)
@@ -12,7 +12,7 @@ Welcome to the Fracktory-5 wiki!
 
 
 - Updating Cura
-    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura1.md)
+    - [Updating To latest Version of Ultimaker Cura](Updating-To-latest-Version-of-Ultimaker-Cura1)
 
 
 - Settings and Configuration 
