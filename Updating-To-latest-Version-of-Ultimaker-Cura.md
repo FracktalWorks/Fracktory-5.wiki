@@ -1,92 +1,139 @@
-## Updating To latest Version of Ultimaker Cura:
+## # 🔄 Updating to the Latest Version of Ultimaker Cura (for Fracktory)
 
+## 1. Locate the Release
 
-1. Go to the Ultimaker Cura repository: [UM Cura Repo](https://github.com/Ultimaker/Cura) and open the release you want to update the Fracktory Version to:
+Go to the Ultimaker Cura repository: [UM Cura Repo](https://github.com/Ultimaker/Cura) and open the release you want to update Fracktory to.
 
-![alt text](cura_repo_version.png)
+<img src="docs/cura_repo_version.png" alt="Cura Repo Release" width="600"/>
 
-2. Open the Commit associated with the release:
+## 2. Open the Commit
 
-![alt text](cura_release_commit.png)
+Open the commit associated with the selected release.
 
-3. Note the the branch and tag associated with the commit. in the below case the branch is 5.9 and the tag is 5.9.1-RC3
+<img src="docs/cura_release_commit.png" alt="Release Commit" width="600"/>
 
-<img src="docs/branch-tag.png" alt="ALT TEXT">
+## 3. Note the Branch and Tag
 
+Identify the branch and tag associated with the commit.  
+In the example below, the branch is `5.9` and the tag is `5.9.1-RC3`.
 
-4. in Github Desktop, select the upsteam branch (since Fracktory is a fork of cura, you can open the cura branches directly) that we saw in step 3. in this case 5.9 or upstream/5.9. iuf you dont see the branch, click "Fetch" to get latest changes upstream.
+<img src="docs/branch-tag.png" alt="Branch and Tag" width="600"/>
 
-![alt text](open_upstream_branch.png)
+## 4. Checkout Upstream Branch in GitHub Desktop
 
-5. Navigate to the commit history of that branch. find the commit that ahs the Tag we are looking for from step 3. Roght click and "create brach from commit"
+In GitHub Desktop, select the upstream branch.  
+If you don’t see it, click "Fetch" to update.
 
-![alt text](navigate_history.png)
+<img src="docs/open_upstream_branch.png" alt="Open Upstream Branch" width="600"/>
 
-![alt text](create_branch_from_commit.png)
+## 5. Create a Branch from the Tagged Commit
 
-5. Create a new branch on Fracktory-5 with the new version number like "Fracktory-5.6.0"
+Navigate to the commit history of that branch and find the tagged commit from step 3.  
+Right-click on it and select "Create branch from commit".
 
-![alt text](create_branch.png)
+<img src="docs/navigate_history.png" alt="Navigate History" width="600"/>
+<img src="docs/create_branch_from_commit.png" alt="Create Branch" width="600"/>
 
-6. In github Desktop, switch to the new branch as well as publish it to cloud.
+Create a new branch named like `Fracktory-5.6.0`.
 
-![alt text](switch_branch.png)
+<img src="docs/create_branch.png" alt="New Branch" width="600"/>
 
-![alt text](publish_branch.png)
+## 6. Switch & Publish the Branch
 
-5. Delete all the unnecessary files that will create merge conflicts: Delete all 3rd party printer profiles in intents, quality, definitions and variants in the "resources" folder. Careful not to delete core files file fdmprinter, fdmextruder.
+Switch to the new branch and publish it to GitHub.
 
-This is what it might look like before deleting:
-![alt text](resources_old.png)
+<img src="docs/switch_branch.png" alt="Switch Branch" width="600"/>
+<img src="docs/publish_branch.png" alt="Publish Branch" width="600"/>
 
-After deleting only the core resource files are left:
-![alt text](resources_new.png)
+## 7. Clean Up Unnecessary Files
 
-6. Merge the previous release branch version of Fracktory 5 into current branch. Squash and merge into a simple commit for simplicity. 
+Delete files that could cause merge conflicts:
+- Delete all 3rd party printer profiles in `resources/intents`, `quality`, `definitions`, and `variants`.
+- Keep only core files like `fdmprinter`, `fdmextruder`.
 
-![alt text](merge.png)
+Before deletion:
 
-![alt text](previous_branch.png)
+<img src="docs/resources_old.png" alt="Old Resources" width="600"/>
 
-7. Resolve conflicts if any using github desktop & vscode source control.
+After deletion:
 
-![alt text](resolve_github.png)
+<img src="docs/resources_new.png" alt="Cleaned Resources" width="600"/>
 
-![alt text](resolve_vscode.png)
+## 8. Merge the Previous Fracktory Branch
 
-7. Update conandata.yaml with latest versioning from the "Current Change" i.e from the latest cura repo you just branched. but comment out the requirements like shown below to prevent the installer from overriding them
+Merge the previous Fracktory version branch into the new one.
+Use **squash and merge** for simplicity.
 
-![alt text](conan.png)
+<img src="docs/merge.png" alt="Merge Previous Branch" width="600"/>
+<img src="docs/previous_branch.png" alt="Previous Fracktory Branch" width="600"/>
 
+## 9. Resolve Conflicts
 
-8. update `latest.json` file in `Fracktory-5` folder, copying from the latest Fracktory version in the conandata.yaml to have cura check for latest version available
+Use GitHub Desktop and VS Code to resolve merge conflicts.
 
-![alt text](latest_json.png)
+<img src="docs/resolve_github.png" alt="Resolve in GitHub Desktop" width="600"/>
+<img src="docs/resolve_vscode.png" alt="Resolve in VS Code" width="600"/>
 
-9. Update guthub actions workflow `cura-installer-windows.yml` with latest verion numbers (like 5.9.1 in this case) for fracktory and Curaengine. You may need to deepdive into the installer in case github action, pyton version, conan etc. is updated upstream and the latest version needs updated build envoronment to compile. 
+## 10. Update `conandata.yaml`
 
-![alt text](docs/application_version.png)
+Update with the latest versioning from the current Cura release.
+Comment out the requirements to avoid installer overrides.
 
-10. change default branch to this new version on Github website : [Change Default Branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch)
+<img src="docs/conan.png" alt="Conan Data" width="600"/>
 
-![alt text](docs/change_default.png)
+## 11. Update `latest.json`
 
-11. Update Curaengine in the same way, and change the default branch to latest. 
+Edit `latest.json` in the `Fracktory-5` folder using the same version info from `conandata.yaml`.
 
-![alt text](docs/cura_engine_upstream_branch.png)
+<img src="docs/latest_json.png" alt="Latest JSON" width="600"/>
 
-![alt text](docs/cura_engine_create_branch.png)
+## 12. Update GitHub Actions Workflow
 
-![alt text](docs/name_engine.png)
+Update `cura-installer-windows.yml` with the latest version numbers for Fracktory and CuraEngine.
 
-![alt text](docs/engine_publish_branch.png)
+> ⚠️ You may also need to update build environment dependencies (like Conan, Python, GitHub runner).
 
-![alt text](docs/engine_merge.png)
+<img src="docs/application_version.png" alt="Application Version" width="600"/>
 
-![alt text](docs/previous_engine.png)
+## 13. Change Default Branch
 
-![alt text](docs/default_engine.png)
+Set the new branch as the default on GitHub:  
+[Change Default Branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch)
 
-12. Follow instruction in Installation/Compilation to compile Fracktory and CuraEngine again. The Build environment may need to be updated since the last update, so update as needed by referenceing [Running Cura From Source](https://github.com/Ultimaker/Cura/wiki/Running-Cura-from-Source)
+<img src="docs/change_default.png" alt="Change Default" width="600"/>
 
-13. Github Actions may need to be updated to properly work. refer [Cura Windows Installer Workflow](https://github.com/Ultimaker/cura-workflows/blob/main/.github/workflows/cura-installer-windows.yml) and edit `\Fracktory-5\.github\workflows\cura-installer-windows.yml` accordingly.
+---
+
+# ⚙️ Update CuraEngine
+
+## 1. Repeat Steps for CuraEngine
+
+Follow the same process (branching, cleaning, merging) for CuraEngine.
+
+<img src="docs/cura_engine_upstream_branch.png" alt="CuraEngine Upstream" width="600"/>
+<img src="docs/cura_engine_create_branch.png" alt="Create CuraEngine Branch" width="600"/>
+<img src="docs/name_engine.png" alt="Name CuraEngine Branch" width="600"/>
+<img src="docs/engine_publish_branch.png" alt="Publish Engine Branch" width="600"/>
+<img src="docs/engine_merge.png" alt="Merge Engine" width="600"/>
+<img src="docs/previous_engine.png" alt="Previous Engine Branch" width="600"/>
+<img src="docs/default_engine.png" alt="Set Default Engine Branch" width="600"/>
+
+---
+
+# 🧪 Final Build & Installer Steps
+
+## 1. Compile Fracktory and CuraEngine
+
+Follow the guide in `Installation/Compilation`.  
+Build environment dependencies may need to be updated—refer to [Running Cura From Source](https://github.com/Ultimaker/Cura/wiki/Running-Cura-from-Source).
+
+## 2. Update GitHub Actions
+
+If needed, update workflows in `.github/workflows/cura-installer-windows.yml` for compatibility.
+
+Reference:  
+[Cura Windows Installer Workflow](https://github.com/Ultimaker/cura-workflows/blob/main/.github/workflows/cura-installer-windows.yml)
+
+---
+
+> ✅ **Done!** Fracktory is now updated to the latest Cura release. 🎉
