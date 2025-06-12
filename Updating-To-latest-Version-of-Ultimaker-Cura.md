@@ -11,7 +11,7 @@
 
 3. Note the the branch and tag associated with the commit. in the below case the branch is 5.9 and the tag is 5.9.1-RC3
 
-<img src="ocs/branch-tag.png" alt="ALT TEXT">
+<img src="docs/branch-tag.png" alt="ALT TEXT">
 
 
 4. in Github Desktop, select the upsteam branch (since Fracktory is a fork of cura, you can open the cura branches directly) that we saw in step 3. in this case 5.9 or upstream/5.9. iuf you dont see the branch, click "Fetch" to get latest changes upstream.
